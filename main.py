@@ -1,5 +1,10 @@
 import os
 
+DRAFT = (
+    "I negotiated one little snooze with my alarm clock this morning, "
+    "and somehow my pajamas ended up winning custody of the entire day."
+)
+
 ENTRY = (
     "I negotiated one snooze with my alarm, and somehow my pajamas "
     "ended up with custody of the entire day."
