@@ -67,3 +67,8 @@ Cuts pass: "little", "clock", "this morning", "winning" -> "with".
 Voice pass: read aloud; "ended up with custody" lands cleaner.
 Final: "I negotiated one snooze with my alarm, and somehow my pajamas
 ended up with custody of the entire day."
+
+## Finisher record
+- Entry (102 chars, genuine second pass: draft 137 -> cut
+  little/clock/this morning/winning):
+  I negotiated one snooze with my alarm, and somehow my pajamas ended up with custody of the entire day.
