@@ -72,3 +72,16 @@ ended up with custody of the entire day."
 - Entry (102 chars, genuine second pass: draft 137 -> cut
   little/clock/this morning/winning):
   I negotiated one snooze with my alarm, and somehow my pajamas ended up with custody of the entire day.
+  enter / Entry is free"; kit `makefun fee show` -> HTTP 404
+  no_entry_fee "it is free to enter". No fee paid.
+- WHY+SKILL: one-liner excuse premis piyama seharian + twist konkret
+  manusiawi (snooze negotiation -> custody); SKILL copywriter
+  (~/workspace/skill-library/awesome-muse-skills/skills/copywriter/SKILL.md,
+  25 candidates, clarity>cleverness, 5-pass edit) + eval-frameworks
+  (skills/eval-frameworks/SKILL.md, criterion-sliced gate). Both read
+  fully, security-checked methodology-only, no scripts run.
+- 3x analysis: (1) judge order on-subject>funny>human>original>simple,
+  gate UTF-8 1-200 one line; (2) differentiation vs simulated generic
+  cat/laundry/comfort rivals (competitor content withheld) — custody
+  escalation; (3) weakness: metaphor clarity, kept plain verbs.
+  3x file review: compliance/char count 102, entry actually run from
